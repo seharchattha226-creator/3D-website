@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif; 
+    background-color: black;
+    color: #e7e7ee;
+    min-height: 100vh;
+    line-height: 1.5;
+}
+   /*CONTAINER*/
+   .container{
+    width: 100%;
+    padding: 1rem 2rem;
+    margin-right: 60px;
+    position: relative;
+    overflow: hidden;
+   }
+   /*HEADER*/
+   .header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5rem;
+
+   }
+   header h1{
+margin: 0;
+font-size: 3rem;
+font-weight: 50;
+margin-right: 150px;
+
+   }
+   nav{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-left:20px;
+   }
+   nav a{
+    letter-spacing: 0.1rem;
+    text-decoration: none;
+    color:lightgray;
+    margin: -2px;
+    justify-content: center;
+    font-size: medium;
+    transition: color 0.2s ease;
+    cursor: pointer;
+    z-index: 999;
+   }
+   nav a :hover{
+    color: #a7a7a7;
+   }
+nav .btn-singing{
+   padding: 1rem 2rem;
+   margin-left:140px;
+   border-radius: 50px;
+   border: none;
+   font-size: 1.2rem;
+   font-weight: 500;
+   background-color: #a7a7a7;
+   transition: background-color 0.5s;
+   cursor: pointer;
+   z-index: 999;
+}
+.btn-singing:hover{
+    background-color: white;
+}
+/*MAIN CONTENT*/
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   padding-left: 100px ;
+    min-height: calc(90vh - 6rem);
+    margin-top: 50px;
+}
+content{
+    max-width: 40rem;
+    margin-right: 30%;
+    z-index: 999;
+}
+.tag-box{
+    position: relative;
+    width: 18rem;
+    height: 2.5rem;
+    border-radius: 40px;
+    margin-left: 5%;
+    padding-left:70px ;
+    background: linear-gradient(to right, #656565, #7f42a7,#6600c5, #5300a0, #757575, #656565);
+    background-size: 200%;
+    animation: aminationGradient 2.5s linera infinite;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3)
+    
+}
+.tag-box .tag{
+    position: absolute;
+    inset: 3px 3px 3px 3px ;
+    background-color: black;
+    border-radius: 50px;
+    padding-left: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+.tag-box .tag:hover{
+    color: #5300a0;
+}
+.content h1{
+    font-size: 3rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    padding-left: 60px;
+    margin: 2rem 0;
+    line-height: 1.2;
+    text-shadow: 0 0 10px rgba(128 , 128, 128 , 0.418);
+
+}
+.description{
+    font-size: 1.2rem;
+    letter-spacing: 0.05em;
+    max-width: 35rem;
+    color: gray;
+    padding-left: 60px;
+
+}
+.buttons{
+display: flex;
+gap: 1rem;
+margin-left: 60px;
+margin-top: 50px;
+}
+.btn-get-started{
+text-decoration: none;
+border: 1px solid #2a2a2a;
+padding: 0.7rem 1.2rem;
+border-radius: 50px;
+font-size: 1.2rem;
+font-weight: 600;
+letter-spacing: 0.1em;
+transition: background-color 0.2s ease;
+z-index: 999;
+}
+.btn-get-started:hover{
+    background-color: #1a1a1a;
+}
+.btn-singing-main{
+    padding: 0.6rem 2.5rem;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.2s ease;
+    background-color:  lightgray;
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+    z-index: 999;
+}
+.btn-singing-main:hover{
+    background-color: gray;
+}
+.robot{
+    position: absolute;
+    top: 0%;
+    right: -25%;
+
+}
